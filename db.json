@@ -1,0 +1,304 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Nguyễn Văn A",
+      "email": "a@example.com",
+      "role": "TM",
+      "permissions": [
+        "create",
+        "update",
+        "assign",
+        "delete",
+        "read"
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "Trần Thị B",
+      "email": "b@example.com",
+      "role": "Student",
+      "permissions": [
+        "read"
+      ]
+    }
+  ],
+  "semesters": [],
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Chuẩn bị tài liệu môn học",
+      "description": "Tài liệu dành cho tuần 1",
+      "startDate": "2025-01-15",
+      "endDate": "2025-01-26",
+      "priority": "medium",
+      "status": "Completed",
+      "createdBy": "u2",
+      "semester": "2025-Spring",
+      "blockName": "Block 1",
+      "file": "https://example.com/week1.pdf",
+      "link": "https://example.com/lecture1",
+      "assignees": [
+        {
+          "response": "",
+          "progress": 0
+        },
+        {
+          "userId": "u1",
+          "response": "",
+          "progress": 0
+        },
+        {
+          "userId": "u2",
+          "response": "",
+          "progress": 0
+        }
+      ],
+      "stageId": "st1",
+      "estimate": "40"
+    },
+    {
+      "title": "abc",
+      "description": "abc",
+      "startDate": "2025-07-13",
+      "endDate": "2025-07-06",
+      "stageId": "st3",
+      "userIds": [],
+      "complete": false,
+      "createdAt": "2025-07-05T08:09:23.038Z",
+      "updatedAt": "2025-07-05T08:09:23.038Z",
+      "id": "M1iVxnn",
+      "priority": "low",
+      "semester": "2025-Summer",
+      "estimate": "40",
+      "assignees": [
+        {
+          "userId": "u2",
+          "response": "",
+          "progress": 0
+        }
+      ]
+    },
+    {
+      "title": "cong viec",
+      "description": "mo ta",
+      "startDate": "2026-01-03",
+      "endDate": "2026-09-20",
+      "estimate": "40",
+      "semester": "2026-Summer",
+      "assignees": [
+        {
+          "userId": "u1",
+          "response": "",
+          "progress": 0
+        },
+        {
+          "userId": "u2",
+          "response": "",
+          "progress": 0
+        }
+      ],
+      "priority": "medium",
+      "stageId": null,
+      "userIds": [],
+      "complete": false,
+      "createdAt": "2025-07-06T03:58:15.468Z",
+      "updatedAt": "2025-07-06T03:58:15.468Z",
+      "id": "MjlbYkv",
+      "subtasks": [
+        {
+          "title": "công việc 1",
+          "assignee": "a@example.com",
+          "startDate": "",
+          "endDate": "",
+          "priority": "low"
+        }
+      ]
+    },
+    {
+      "title": "abc",
+      "description": "abc",
+      "startDate": "2025-06-14",
+      "endDate": "2025-07-20",
+      "estimate": "40",
+      "semester": "2025-Summer",
+      "assignees": [
+        {
+          "userId": "u1",
+          "response": "",
+          "progress": 0
+        }
+      ],
+      "priority": "low",
+      "stageId": "st3",
+      "userIds": [],
+      "complete": false,
+      "createdAt": "2025-07-06T04:07:11.782Z",
+      "updatedAt": "2025-07-06T04:07:11.782Z",
+      "id": "9cje9K9"
+    },
+    {
+      "title": "Eum Et Iusto1",
+      "description": "adasdsadasdasda",
+      "startDate": "2025-07-03",
+      "endDate": "2025-07-25",
+      "estimate": "16",
+      "semester": "2025-Summer",
+      "assignees": [
+        {
+          "userId": "u1",
+          "response": "",
+          "progress": 0
+        }
+      ],
+      "priority": "medium",
+      "subtasks": [
+        {
+          "title": "công việc 1",
+          "assignee": "u1",
+          "startDate": "2025-07-29",
+          "endDate": "",
+          "priority": "medium"
+        }
+      ],
+      "stageId": null,
+      "userIds": [],
+      "complete": false,
+      "createdAt": "2025-07-13T10:59:56.099Z",
+      "updatedAt": "2025-07-13T10:59:56.099Z",
+      "id": "NGRzzUW"
+    },
+    {
+      "title": "abc",
+      "assignees": [
+        {
+          "userId": "u1",
+          "response": "",
+          "progress": 0
+        },
+        {
+          "userId": "u2",
+          "response": "",
+          "progress": 0
+        }
+      ],
+      "startDate": "2025-07-27",
+      "endDate": "2025-08-10",
+      "priority": "medium",
+      "estimate": "40",
+      "semester": "2025-Summer",
+      "description": "mô tả",
+      "subtasks": [
+        {
+          "title": "abcd",
+          "assignee": null,
+          "startDate": "",
+          "endDate": "",
+          "priority": "medium"
+        }
+      ],
+      "stageId": null,
+      "userIds": [],
+      "complete": false,
+      "createdAt": "2025-07-26T04:38:54.247Z",
+      "updatedAt": "2025-07-26T04:38:54.247Z",
+      "id": "NdzSVo_"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "userId": "u2",
+      "message": "Bạn có hoạt động bắt buộc ngày 20/01/2025",
+      "type": "Reminder",
+      "readStatus": false,
+      "isDeleted": false
+    }
+  ],
+  "stages": [
+    {
+      "id": "st1",
+      "title": "Chờ xử lý"
+    },
+    {
+      "id": "st2",
+      "title": "Đang thực hiện"
+    },
+    {
+      "id": "st3",
+      "title": "Hoàn thành"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "name": "Workshop Kỹ năng mềm",
+      "type": "event",
+      "description": "Hội thảo chia sẻ kỹ năng làm việc nhóm",
+      "priority": "medium",
+      "stages": "st2",
+      "start_time": "2025-02-15T09:00:00Z",
+      "end_time": "2025-02-15T11:30:00Z",
+      "location": "Hội trường A",
+      "online_link": "",
+      "mandatory": true,
+      "category": "workshop",
+      "created_by": "u1",
+      "created_at": "2025-01-05T10:00:00Z",
+      "updated_at": "2025-01-10T12:00:00Z"
+    },
+    {
+      "id": "a2",
+      "name": "Bài tập nhóm môn Web",
+      "type": "task",
+      "description": "Phân công task dự án nhóm",
+      "priority": "high",
+      "stages": "st1",
+      "start_time": "2025-02-01T00:00:00Z",
+      "end_time": "2025-02-28T23:59:59Z",
+      "mandatory": false,
+      "created_by": "u2",
+      "created_at": "2025-01-20T08:30:00Z",
+      "updated_at": "2025-01-21T09:00:00Z"
+    }
+  ],
+  "activity_participants": [
+    {
+      "id": "ap1",
+      "activity_id": "a1",
+      "user_id": "u2",
+      "role": "participant",
+      "status": "joined"
+    },
+    {
+      "id": "ap2",
+      "activity_id": "a2",
+      "user_id": "u1",
+      "role": "executor",
+      "status": "accepted"
+    }
+  ],
+  "activity_files": [
+    {
+      "id": "f1",
+      "activity_id": "a1",
+      "file_url": "https://example.com/kynangmem.pdf",
+      "file_name": "kynangmem.pdf"
+    },
+    {
+      "id": "f2",
+      "activity_id": "a2",
+      "file_url": "https://example.com/task-web.docx",
+      "file_name": "task-web.docx"
+    }
+  ],
+  "activity_feedback": [
+    {
+      "id": "fb1",
+      "activity_id": "a1",
+      "user_id": "u2",
+      "content": "Nội dung workshop rất bổ ích, giúp mình cải thiện kỹ năng nhóm.",
+      "submitted_at": "2025-02-15T13:00:00Z"
+    }
+  ]
+}
